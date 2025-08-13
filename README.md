@@ -1,2 +1,0 @@
-# RockPaperScissor
-# RockPaperScissor
